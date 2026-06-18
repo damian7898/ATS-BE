@@ -1,0 +1,27 @@
+[
+  {
+    "id": "dep-eng",
+    "name": "Engineering",
+    "description": "Product engineering"
+  },
+  {
+    "id": "dep-data",
+    "name": "Data",
+    "description": "Analytics and BI"
+  },
+  {
+    "id": "dep-hr",
+    "name": "HR",
+    "description": "People operations"
+  },
+  {
+    "id": "dep-prod",
+    "name": "Product",
+    "description": "Product management"
+  },
+  {
+    "id": "dep-design",
+    "name": "Design",
+    "description": "UX and visual design"
+  }
+]

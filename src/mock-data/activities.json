@@ -1,0 +1,578 @@
+[
+  {
+    "id": "2ac59c78-baad-4e9c-8549-2b6a15da9e2c",
+    "createdAt": "2026-06-18T23:35:27.655Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "58b212b9-3ca2-4ee4-b311-71f397bb19bf",
+    "createdAt": "2026-06-18T23:32:13.781Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-36",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "bcbfca17-b142-40fb-9aab-e86a7e98c533",
+    "createdAt": "2026-06-18T23:30:57.172Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-29",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "eb87ad2f-7c9b-44d3-a90b-fc66e14bc718",
+    "createdAt": "2026-06-17T19:54:12.880Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-22",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "b97268b0-a48e-4306-b270-e03dfff48b8a",
+    "createdAt": "2026-06-17T19:47:42.699Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-15",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "29dbfd53-ea92-4415-a628-5e09f79ae56f",
+    "createdAt": "2026-06-17T19:47:18.956Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "93e18b6b-4891-4ee5-93b1-6365432b0086",
+    "createdAt": "2026-06-17T19:45:46.902Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Rejected",
+    "targetId": "app-3",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "84360ba7-1336-484f-b847-415a87aef6a7",
+    "createdAt": "2026-06-17T19:20:31.578Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-8",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "0df2714b-bba8-4c91-b748-fd50e12d50f0",
+    "createdAt": "2026-06-17T19:20:29.162Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-8",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "a8b3416b-b96d-4551-90fa-f46f4133c977",
+    "createdAt": "2026-06-17T19:20:26.771Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-8",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "c17c994c-db4a-4ea3-80c2-83ba84b32744",
+    "createdAt": "2026-06-17T19:13:52.477Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "a2498a1e-fc1d-4188-9e5e-df94d33b5069",
+    "createdAt": "2026-06-17T19:12:21.309Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "3f786b67-bf6a-4ea9-82af-485827a45d38",
+    "createdAt": "2026-06-17T19:12:20.517Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "3b833a5e-654a-40bf-a6a1-2cdc337c9f50",
+    "createdAt": "2026-06-17T19:12:19.676Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "208ffa7d-6187-4e89-8b76-70d12644e0d3",
+    "createdAt": "2026-06-17T19:12:18.673Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "0bde62f2-e0be-49fe-8993-add355fd166c",
+    "createdAt": "2026-06-17T19:05:17.837Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Rejected",
+    "targetId": "app-5",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "1df20eec-f474-49f3-9626-9a72c5a65a04",
+    "createdAt": "2026-06-17T19:05:16.449Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Hired",
+    "targetId": "app-5",
+    "targetType": "application",
+    "type": "candidate_hired"
+  },
+  {
+    "id": "ee8e90a0-48ec-4e35-b005-48aac84a1214",
+    "createdAt": "2026-06-17T19:05:14.978Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Offer",
+    "targetId": "app-6",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "c2f31c45-c2a0-4e13-8836-df3851d358cc",
+    "createdAt": "2026-06-17T19:05:13.362Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Offer",
+    "targetId": "app-5",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "b076e818-5c07-4a00-a667-5359f32258ce",
+    "createdAt": "2026-06-17T19:05:12.673Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Technical Interview",
+    "targetId": "app-4",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "8728b336-8632-4662-9ff3-2ea97236aa7e",
+    "createdAt": "2026-06-17T19:05:12.130Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Technical Interview",
+    "targetId": "app-4",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "2aef0ae2-4357-4403-a24d-8c4a744a86b0",
+    "createdAt": "2026-06-17T19:05:11.298Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-3",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "157c2a49-b1cd-4a06-b318-c435811f285b",
+    "createdAt": "2026-06-17T19:05:10.632Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "61601eb4-0785-4e80-a7da-3cdec6dd90f0",
+    "createdAt": "2026-06-17T19:05:10.113Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-2",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "a9a11eb8-5718-47e3-84a7-ff7affd375a9",
+    "createdAt": "2026-06-17T19:05:09.546Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-9",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "9f0c2c2f-5ceb-401e-a8f8-8863588bce07",
+    "createdAt": "2026-06-17T19:05:09.074Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-16",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "1f934d43-e583-49f0-9c48-7f9ad4797eb0",
+    "createdAt": "2026-06-17T19:05:08.689Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-16",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "61aa4460-de62-4109-bda8-f5f7c095bc6d",
+    "createdAt": "2026-06-17T19:05:08.361Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-23",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "ee333df8-bd94-48ff-8c7d-871d5ff5e8ce",
+    "createdAt": "2026-06-17T19:05:08.042Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-30",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "914f25d6-6778-4014-9e7c-c604a77dfc68",
+    "createdAt": "2026-06-17T19:05:07.593Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-37",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "01fe800e-3046-42a1-8047-c847f940e026",
+    "createdAt": "2026-06-17T19:05:07.178Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-44",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "d921ea62-5eff-4e46-8106-792a2d394bad",
+    "createdAt": "2026-06-17T19:05:04.472Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "47dcc11d-1eb5-4c04-8363-9a64ebd99acd",
+    "createdAt": "2026-06-17T19:05:02.089Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "cb80bf5b-d0c0-42a8-a55e-459fb7d94b3b",
+    "createdAt": "2026-06-17T19:05:01.580Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-8",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "0746b8c4-88ea-4501-8370-d59f23977ead",
+    "createdAt": "2026-06-17T19:05:01.211Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-15",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "40e2b90b-8351-4381-ae6d-c68b8f4674c1",
+    "createdAt": "2026-06-17T19:05:00.779Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-22",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "971f8d82-b80c-4b65-b36e-de90fc54f5bb",
+    "createdAt": "2026-06-17T19:05:00.386Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-29",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "4007602b-f170-4dc8-976d-9f661670ee7e",
+    "createdAt": "2026-06-17T19:05:00.075Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-36",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "dc0e68c1-c5f9-4bda-bc61-2534466258c1",
+    "createdAt": "2026-06-17T19:04:59.699Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-43",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "3409b7b0-68cc-4d02-b5d6-fa7b86b0162c",
+    "createdAt": "2026-06-17T19:04:59.341Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-50",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "4fb899bd-db5c-484b-9bee-683870186289",
+    "createdAt": "2026-06-17T19:04:56.618Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "a9c236b6-e27a-40fe-8b81-fa8a43eb6931",
+    "createdAt": "2026-06-17T19:04:53.090Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "f33c20e9-6c93-4fa3-ab0d-2d22a5272c7c",
+    "createdAt": "2026-06-17T18:17:36.779Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "d9abe1fc-8e61-4491-b448-1312df8c0f1a",
+    "createdAt": "2026-06-17T18:17:36.613Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "04da17a3-65e1-42c7-9537-9d02d22c2818",
+    "createdAt": "2026-06-17T18:17:36.382Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "6ddb2e39-38e1-49f1-bfe7-1d45cd8c5305",
+    "createdAt": "2026-06-17T18:17:36.241Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "698da6db-3c00-4e63-9037-60cf1a64b138",
+    "createdAt": "2026-06-17T18:17:36.079Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "02b96745-4f4c-42a9-94ce-bb6d726ba301",
+    "createdAt": "2026-06-17T18:17:35.871Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "96ff7990-0f70-4028-9a7d-011fadcf802c",
+    "createdAt": "2026-06-17T18:17:35.616Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "abe40306-0288-4275-9565-c57367a9c05b",
+    "createdAt": "2026-06-17T18:17:35.447Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "36490981-eedf-4568-bf9d-2333147aaa2e",
+    "createdAt": "2026-06-17T18:17:35.294Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "c5df64fe-3837-419f-ae06-2b07a0bebede",
+    "createdAt": "2026-06-17T18:17:34.942Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "25f31714-7ab8-4a97-bd2f-2e72ae0f2f01",
+    "createdAt": "2026-06-17T18:17:34.762Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "dd7f7349-e744-4ae5-9151-6797aeb1c44c",
+    "createdAt": "2026-06-17T18:17:28.720Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "ba0a7757-2eb2-4fcd-b417-ff1826f79a15",
+    "createdAt": "2026-06-17T18:12:39.405Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "548d84e2-bfa5-45d7-82fd-c687c2b43aab",
+    "createdAt": "2026-06-17T18:11:58.919Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "3e2dd2c9-f65f-44eb-94b3-b41bd5b95806",
+    "createdAt": "2026-06-17T18:11:29.120Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "d0c80391-8204-433a-a08f-9188d5c8374a",
+    "createdAt": "2026-06-17T18:11:20.335Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Interview",
+    "targetId": "app-3",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "6b652677-3999-408b-9445-a53d161ecb83",
+    "createdAt": "2026-06-17T18:11:17.863Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-2",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "865f62ae-d551-4ea2-81a8-ade26860d8ac",
+    "createdAt": "2026-06-17T18:11:17.454Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Applied",
+    "targetId": "app-1",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "22d3c3d4-1b0e-4ab3-8917-ed0202b0b0fc",
+    "createdAt": "2026-06-17T18:11:16.973Z",
+    "actorId": "usr-1",
+    "message": "Application moved to Screening",
+    "targetId": "app-2",
+    "targetType": "application",
+    "type": "application_stage_changed"
+  },
+  {
+    "id": "90c764bb-c481-4fe4-ba9a-a25bd5a0f7af",
+    "createdAt": "2026-06-17T18:10:49.785Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "632f0de1-2b18-4995-99b0-cf5717dd6aca",
+    "createdAt": "2026-06-17T18:10:46.837Z",
+    "actorId": "usr-1",
+    "message": "Settings updated",
+    "targetId": "settings",
+    "targetType": "settings",
+    "type": "settings_updated"
+  },
+  {
+    "id": "7c1d5416-3557-4e52-9f91-79c1f3a56483",
+    "type": "job_created",
+    "actorId": "usr-1",
+    "targetType": "job",
+    "targetId": "job-1",
+    "message": "Initial seed created.",
+    "createdAt": "2026-06-17T18:06:52.671Z"
+  }
+]

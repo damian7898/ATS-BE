@@ -1,0 +1,77 @@
+[
+  {
+    "id": "skill-1",
+    "name": "TypeScript",
+    "category": "technical"
+  },
+  {
+    "id": "skill-2",
+    "name": "React",
+    "category": "technical"
+  },
+  {
+    "id": "skill-3",
+    "name": "Next.js",
+    "category": "technical"
+  },
+  {
+    "id": "skill-4",
+    "name": "Node.js",
+    "category": "technical"
+  },
+  {
+    "id": "skill-5",
+    "name": "NestJS",
+    "category": "technical"
+  },
+  {
+    "id": "skill-6",
+    "name": "Python",
+    "category": "technical"
+  },
+  {
+    "id": "skill-7",
+    "name": "FastAPI",
+    "category": "technical"
+  },
+  {
+    "id": "skill-8",
+    "name": "Docker",
+    "category": "technical"
+  },
+  {
+    "id": "skill-9",
+    "name": "AWS",
+    "category": "technical"
+  },
+  {
+    "id": "skill-10",
+    "name": "PostgreSQL",
+    "category": "technical"
+  },
+  {
+    "id": "skill-11",
+    "name": "GraphQL",
+    "category": "technical"
+  },
+  {
+    "id": "skill-12",
+    "name": "Figma",
+    "category": "technical"
+  },
+  {
+    "id": "skill-13",
+    "name": "SQL",
+    "category": "technical"
+  },
+  {
+    "id": "skill-14",
+    "name": "Kubernetes",
+    "category": "technical"
+  },
+  {
+    "id": "skill-15",
+    "name": "CI/CD",
+    "category": "technical"
+  }
+]

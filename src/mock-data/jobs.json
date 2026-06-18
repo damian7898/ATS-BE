@@ -1,0 +1,422 @@
+[
+  {
+    "id": "job-1",
+    "slug": "position-1",
+    "title": "Position 1",
+    "description": "Job description for Position 1",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "TypeScript"
+    ],
+    "salary": "30000 EUR",
+    "location": "Madrid",
+    "department": "Engineering",
+    "modality": "onsite",
+    "employmentType": "full-time",
+    "status": "open",
+    "isActive": false,
+    "createdBy": "usr-1",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-2",
+    "slug": "position-2",
+    "title": "Position 2",
+    "description": "Job description for Position 2",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "React"
+    ],
+    "salary": "31200 EUR",
+    "location": "Barcelona",
+    "department": "Data",
+    "modality": "remote",
+    "employmentType": "part-time",
+    "status": "closed",
+    "isActive": true,
+    "createdBy": "usr-2",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-3",
+    "slug": "position-3",
+    "title": "Position 3",
+    "description": "Job description for Position 3",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Next.js"
+    ],
+    "salary": "32400 EUR",
+    "location": "CDMX",
+    "department": "HR",
+    "modality": "hybrid",
+    "employmentType": "contract",
+    "status": "draft",
+    "isActive": true,
+    "createdBy": "usr-3",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-4",
+    "slug": "position-4",
+    "title": "Position 4",
+    "description": "Job description for Position 4",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Node.js"
+    ],
+    "salary": "33600 EUR",
+    "location": "Bogota",
+    "department": "Product",
+    "modality": "onsite",
+    "employmentType": "internship",
+    "status": "open",
+    "isActive": true,
+    "createdBy": "usr-4",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-5",
+    "slug": "position-5",
+    "title": "Position 5",
+    "description": "Job description for Position 5",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "NestJS"
+    ],
+    "salary": "34800 EUR",
+    "location": "Buenos Aires",
+    "department": "Design",
+    "modality": "remote",
+    "employmentType": "full-time",
+    "status": "closed",
+    "isActive": true,
+    "createdBy": "usr-5",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-6",
+    "slug": "position-6",
+    "title": "Position 6",
+    "description": "Job description for Position 6",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Python"
+    ],
+    "salary": "36000 EUR",
+    "location": "Madrid",
+    "department": "Engineering",
+    "modality": "hybrid",
+    "employmentType": "part-time",
+    "status": "draft",
+    "isActive": false,
+    "createdBy": "usr-6",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-7",
+    "slug": "position-7",
+    "title": "Position 7",
+    "description": "Job description for Position 7",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "FastAPI"
+    ],
+    "salary": "37200 EUR",
+    "location": "Barcelona",
+    "department": "Data",
+    "modality": "onsite",
+    "employmentType": "contract",
+    "status": "open",
+    "isActive": true,
+    "createdBy": "usr-7",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-8",
+    "slug": "position-8",
+    "title": "Position 8",
+    "description": "Job description for Position 8",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Docker"
+    ],
+    "salary": "38400 EUR",
+    "location": "CDMX",
+    "department": "HR",
+    "modality": "remote",
+    "employmentType": "internship",
+    "status": "closed",
+    "isActive": true,
+    "createdBy": "usr-8",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-9",
+    "slug": "position-9",
+    "title": "Position 9",
+    "description": "Job description for Position 9",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "AWS"
+    ],
+    "salary": "39600 EUR",
+    "location": "Bogota",
+    "department": "Product",
+    "modality": "hybrid",
+    "employmentType": "full-time",
+    "status": "draft",
+    "isActive": true,
+    "createdBy": "usr-9",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-10",
+    "slug": "position-10",
+    "title": "Position 10",
+    "description": "Job description for Position 10",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "PostgreSQL"
+    ],
+    "salary": "40800 EUR",
+    "location": "Buenos Aires",
+    "department": "Design",
+    "modality": "onsite",
+    "employmentType": "part-time",
+    "status": "open",
+    "isActive": true,
+    "createdBy": "usr-10",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-11",
+    "slug": "position-11",
+    "title": "Position 11",
+    "description": "Job description for Position 11",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "GraphQL"
+    ],
+    "salary": "42000 EUR",
+    "location": "Madrid",
+    "department": "Engineering",
+    "modality": "remote",
+    "employmentType": "contract",
+    "status": "closed",
+    "isActive": false,
+    "createdBy": "usr-1",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-12",
+    "slug": "position-12",
+    "title": "Position 12",
+    "description": "Job description for Position 12",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Figma"
+    ],
+    "salary": "43200 EUR",
+    "location": "Barcelona",
+    "department": "Data",
+    "modality": "hybrid",
+    "employmentType": "internship",
+    "status": "draft",
+    "isActive": true,
+    "createdBy": "usr-2",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-13",
+    "slug": "position-13",
+    "title": "Position 13",
+    "description": "Job description for Position 13",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "SQL"
+    ],
+    "salary": "44400 EUR",
+    "location": "CDMX",
+    "department": "HR",
+    "modality": "onsite",
+    "employmentType": "full-time",
+    "status": "open",
+    "isActive": true,
+    "createdBy": "usr-3",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-14",
+    "slug": "position-14",
+    "title": "Position 14",
+    "description": "Job description for Position 14",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Kubernetes"
+    ],
+    "salary": "45600 EUR",
+    "location": "Bogota",
+    "department": "Product",
+    "modality": "remote",
+    "employmentType": "part-time",
+    "status": "closed",
+    "isActive": true,
+    "createdBy": "usr-4",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-15",
+    "slug": "position-15",
+    "title": "Position 15",
+    "description": "Job description for Position 15",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "CI/CD"
+    ],
+    "salary": "46800 EUR",
+    "location": "Buenos Aires",
+    "department": "Design",
+    "modality": "hybrid",
+    "employmentType": "contract",
+    "status": "draft",
+    "isActive": true,
+    "createdBy": "usr-5",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-16",
+    "slug": "position-16",
+    "title": "Position 16",
+    "description": "Job description for Position 16",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "TypeScript"
+    ],
+    "salary": "48000 EUR",
+    "location": "Madrid",
+    "department": "Engineering",
+    "modality": "onsite",
+    "employmentType": "internship",
+    "status": "open",
+    "isActive": false,
+    "createdBy": "usr-6",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-17",
+    "slug": "position-17",
+    "title": "Position 17",
+    "description": "Job description for Position 17",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "React"
+    ],
+    "salary": "49200 EUR",
+    "location": "Barcelona",
+    "department": "Data",
+    "modality": "remote",
+    "employmentType": "full-time",
+    "status": "closed",
+    "isActive": true,
+    "createdBy": "usr-7",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-18",
+    "slug": "position-18",
+    "title": "Position 18",
+    "description": "Job description for Position 18",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Next.js"
+    ],
+    "salary": "50400 EUR",
+    "location": "CDMX",
+    "department": "HR",
+    "modality": "hybrid",
+    "employmentType": "part-time",
+    "status": "draft",
+    "isActive": true,
+    "createdBy": "usr-8",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-19",
+    "slug": "position-19",
+    "title": "Position 19",
+    "description": "Job description for Position 19",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "Node.js"
+    ],
+    "salary": "51600 EUR",
+    "location": "Bogota",
+    "department": "Product",
+    "modality": "onsite",
+    "employmentType": "contract",
+    "status": "open",
+    "isActive": true,
+    "createdBy": "usr-9",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "job-20",
+    "slug": "position-20",
+    "title": "Position 20",
+    "description": "Job description for Position 20",
+    "requirements": [
+      "Communication",
+      "Teamwork",
+      "NestJS"
+    ],
+    "salary": "52800 EUR",
+    "location": "Buenos Aires",
+    "department": "Design",
+    "modality": "remote",
+    "employmentType": "internship",
+    "status": "closed",
+    "isActive": true,
+    "createdBy": "usr-10",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  }
+]

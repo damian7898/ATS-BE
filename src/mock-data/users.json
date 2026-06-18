@@ -1,0 +1,102 @@
+[
+  {
+    "id": "usr-1",
+    "firstName": "User1",
+    "lastName": "ATS",
+    "email": "user1@company.com",
+    "role": "Admin",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-2",
+    "firstName": "User2",
+    "lastName": "ATS",
+    "email": "user2@company.com",
+    "role": "Recruiter",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-3",
+    "firstName": "User3",
+    "lastName": "ATS",
+    "email": "user3@company.com",
+    "role": "Hiring Manager",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-4",
+    "firstName": "User4",
+    "lastName": "ATS",
+    "email": "user4@company.com",
+    "role": "Interviewer",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-5",
+    "firstName": "User5",
+    "lastName": "ATS",
+    "email": "user5@company.com",
+    "role": "Viewer",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-6",
+    "firstName": "User6",
+    "lastName": "ATS",
+    "email": "user6@company.com",
+    "role": "Admin",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-7",
+    "firstName": "User7",
+    "lastName": "ATS",
+    "email": "user7@company.com",
+    "role": "Recruiter",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-8",
+    "firstName": "User8",
+    "lastName": "ATS",
+    "email": "user8@company.com",
+    "role": "Hiring Manager",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-9",
+    "firstName": "User9",
+    "lastName": "ATS",
+    "email": "user9@company.com",
+    "role": "Interviewer",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "usr-10",
+    "firstName": "User10",
+    "lastName": "ATS",
+    "email": "user10@company.com",
+    "role": "Viewer",
+    "active": true,
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  }
+]

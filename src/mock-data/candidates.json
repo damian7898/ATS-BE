@@ -1,0 +1,952 @@
+[
+  {
+    "id": "cand-1",
+    "firstName": "Candidate1",
+    "lastName": "Profile",
+    "email": "candidate1@mail.com",
+    "phone": "+34 600 000 001",
+    "linkedin": "https://linkedin.com/in/candidate1",
+    "github": "https://github.com/candidate1",
+    "cvUrl": "https://cv.example.com/candidate1.pdf",
+    "location": "Madrid",
+    "status": "Applied",
+    "skills": [
+      "TypeScript",
+      "Next.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-2",
+    "firstName": "Candidate2",
+    "lastName": "Profile",
+    "email": "candidate2@mail.com",
+    "phone": "+34 600 000 002",
+    "linkedin": "https://linkedin.com/in/candidate2",
+    "github": "https://github.com/candidate2",
+    "cvUrl": "https://cv.example.com/candidate2.pdf",
+    "location": "Barcelona",
+    "status": "Screening",
+    "skills": [
+      "React",
+      "Node.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-3",
+    "firstName": "Candidate3",
+    "lastName": "Profile",
+    "email": "candidate3@mail.com",
+    "phone": "+34 600 000 003",
+    "linkedin": "https://linkedin.com/in/candidate3",
+    "github": "https://github.com/candidate3",
+    "cvUrl": "https://cv.example.com/candidate3.pdf",
+    "location": "CDMX",
+    "status": "Interview",
+    "skills": [
+      "Next.js",
+      "NestJS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-4",
+    "firstName": "Candidate4",
+    "lastName": "Profile",
+    "email": "candidate4@mail.com",
+    "phone": "+34 600 000 004",
+    "linkedin": "https://linkedin.com/in/candidate4",
+    "github": "https://github.com/candidate4",
+    "cvUrl": "https://cv.example.com/candidate4.pdf",
+    "location": "Bogota",
+    "status": "Technical Interview",
+    "skills": [
+      "Node.js",
+      "Python"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-5",
+    "firstName": "Candidate5",
+    "lastName": "Profile",
+    "email": "candidate5@mail.com",
+    "phone": "+34 600 000 005",
+    "linkedin": "https://linkedin.com/in/candidate5",
+    "github": "https://github.com/candidate5",
+    "cvUrl": "https://cv.example.com/candidate5.pdf",
+    "location": "Buenos Aires",
+    "status": "Offer",
+    "skills": [
+      "NestJS",
+      "FastAPI"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-6",
+    "firstName": "Candidate6",
+    "lastName": "Profile",
+    "email": "candidate6@mail.com",
+    "phone": "+34 600 000 006",
+    "linkedin": "https://linkedin.com/in/candidate6",
+    "github": "https://github.com/candidate6",
+    "cvUrl": "https://cv.example.com/candidate6.pdf",
+    "location": "Madrid",
+    "status": "Hired",
+    "skills": [
+      "Python",
+      "Docker"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-7",
+    "firstName": "Candidate7",
+    "lastName": "Profile",
+    "email": "candidate7@mail.com",
+    "phone": "+34 600 000 007",
+    "linkedin": "https://linkedin.com/in/candidate7",
+    "github": "https://github.com/candidate7",
+    "cvUrl": "https://cv.example.com/candidate7.pdf",
+    "location": "Barcelona",
+    "status": "Rejected",
+    "skills": [
+      "FastAPI",
+      "AWS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-8",
+    "firstName": "Candidate8",
+    "lastName": "Profile",
+    "email": "candidate8@mail.com",
+    "phone": "+34 600 000 008",
+    "linkedin": "https://linkedin.com/in/candidate8",
+    "github": "https://github.com/candidate8",
+    "cvUrl": "https://cv.example.com/candidate8.pdf",
+    "location": "CDMX",
+    "status": "Applied",
+    "skills": [
+      "Docker",
+      "PostgreSQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-9",
+    "firstName": "Candidate9",
+    "lastName": "Profile",
+    "email": "candidate9@mail.com",
+    "phone": "+34 600 000 009",
+    "linkedin": "https://linkedin.com/in/candidate9",
+    "github": "https://github.com/candidate9",
+    "cvUrl": "https://cv.example.com/candidate9.pdf",
+    "location": "Bogota",
+    "status": "Screening",
+    "skills": [
+      "AWS",
+      "GraphQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-10",
+    "firstName": "Candidate10",
+    "lastName": "Profile",
+    "email": "candidate10@mail.com",
+    "phone": "+34 600 000 010",
+    "linkedin": "https://linkedin.com/in/candidate10",
+    "github": "https://github.com/candidate10",
+    "cvUrl": "https://cv.example.com/candidate10.pdf",
+    "location": "Buenos Aires",
+    "status": "Interview",
+    "skills": [
+      "PostgreSQL",
+      "Figma"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-11",
+    "firstName": "Candidate11",
+    "lastName": "Profile",
+    "email": "candidate11@mail.com",
+    "phone": "+34 600 000 011",
+    "linkedin": "https://linkedin.com/in/candidate11",
+    "github": "https://github.com/candidate11",
+    "cvUrl": "https://cv.example.com/candidate11.pdf",
+    "location": "Madrid",
+    "status": "Technical Interview",
+    "skills": [
+      "GraphQL",
+      "SQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-12",
+    "firstName": "Candidate12",
+    "lastName": "Profile",
+    "email": "candidate12@mail.com",
+    "phone": "+34 600 000 012",
+    "linkedin": "https://linkedin.com/in/candidate12",
+    "github": "https://github.com/candidate12",
+    "cvUrl": "https://cv.example.com/candidate12.pdf",
+    "location": "Barcelona",
+    "status": "Offer",
+    "skills": [
+      "Figma",
+      "Kubernetes"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-13",
+    "firstName": "Candidate13",
+    "lastName": "Profile",
+    "email": "candidate13@mail.com",
+    "phone": "+34 600 000 013",
+    "linkedin": "https://linkedin.com/in/candidate13",
+    "github": "https://github.com/candidate13",
+    "cvUrl": "https://cv.example.com/candidate13.pdf",
+    "location": "CDMX",
+    "status": "Hired",
+    "skills": [
+      "SQL",
+      "CI/CD"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-14",
+    "firstName": "Candidate14",
+    "lastName": "Profile",
+    "email": "candidate14@mail.com",
+    "phone": "+34 600 000 014",
+    "linkedin": "https://linkedin.com/in/candidate14",
+    "github": "https://github.com/candidate14",
+    "cvUrl": "https://cv.example.com/candidate14.pdf",
+    "location": "Bogota",
+    "status": "Rejected",
+    "skills": [
+      "Kubernetes",
+      "TypeScript"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-15",
+    "firstName": "Candidate15",
+    "lastName": "Profile",
+    "email": "candidate15@mail.com",
+    "phone": "+34 600 000 015",
+    "linkedin": "https://linkedin.com/in/candidate15",
+    "github": "https://github.com/candidate15",
+    "cvUrl": "https://cv.example.com/candidate15.pdf",
+    "location": "Buenos Aires",
+    "status": "Applied",
+    "skills": [
+      "CI/CD",
+      "React"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-16",
+    "firstName": "Candidate16",
+    "lastName": "Profile",
+    "email": "candidate16@mail.com",
+    "phone": "+34 600 000 016",
+    "linkedin": "https://linkedin.com/in/candidate16",
+    "github": "https://github.com/candidate16",
+    "cvUrl": "https://cv.example.com/candidate16.pdf",
+    "location": "Madrid",
+    "status": "Screening",
+    "skills": [
+      "TypeScript",
+      "Next.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-17",
+    "firstName": "Candidate17",
+    "lastName": "Profile",
+    "email": "candidate17@mail.com",
+    "phone": "+34 600 000 017",
+    "linkedin": "https://linkedin.com/in/candidate17",
+    "github": "https://github.com/candidate17",
+    "cvUrl": "https://cv.example.com/candidate17.pdf",
+    "location": "Barcelona",
+    "status": "Interview",
+    "skills": [
+      "React",
+      "Node.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-18",
+    "firstName": "Candidate18",
+    "lastName": "Profile",
+    "email": "candidate18@mail.com",
+    "phone": "+34 600 000 018",
+    "linkedin": "https://linkedin.com/in/candidate18",
+    "github": "https://github.com/candidate18",
+    "cvUrl": "https://cv.example.com/candidate18.pdf",
+    "location": "CDMX",
+    "status": "Technical Interview",
+    "skills": [
+      "Next.js",
+      "NestJS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-19",
+    "firstName": "Candidate19",
+    "lastName": "Profile",
+    "email": "candidate19@mail.com",
+    "phone": "+34 600 000 019",
+    "linkedin": "https://linkedin.com/in/candidate19",
+    "github": "https://github.com/candidate19",
+    "cvUrl": "https://cv.example.com/candidate19.pdf",
+    "location": "Bogota",
+    "status": "Offer",
+    "skills": [
+      "Node.js",
+      "Python"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-20",
+    "firstName": "Candidate20",
+    "lastName": "Profile",
+    "email": "candidate20@mail.com",
+    "phone": "+34 600 000 020",
+    "linkedin": "https://linkedin.com/in/candidate20",
+    "github": "https://github.com/candidate20",
+    "cvUrl": "https://cv.example.com/candidate20.pdf",
+    "location": "Buenos Aires",
+    "status": "Hired",
+    "skills": [
+      "NestJS",
+      "FastAPI"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-21",
+    "firstName": "Candidate21",
+    "lastName": "Profile",
+    "email": "candidate21@mail.com",
+    "phone": "+34 600 000 021",
+    "linkedin": "https://linkedin.com/in/candidate21",
+    "github": "https://github.com/candidate21",
+    "cvUrl": "https://cv.example.com/candidate21.pdf",
+    "location": "Madrid",
+    "status": "Rejected",
+    "skills": [
+      "Python",
+      "Docker"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-22",
+    "firstName": "Candidate22",
+    "lastName": "Profile",
+    "email": "candidate22@mail.com",
+    "phone": "+34 600 000 022",
+    "linkedin": "https://linkedin.com/in/candidate22",
+    "github": "https://github.com/candidate22",
+    "cvUrl": "https://cv.example.com/candidate22.pdf",
+    "location": "Barcelona",
+    "status": "Applied",
+    "skills": [
+      "FastAPI",
+      "AWS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-23",
+    "firstName": "Candidate23",
+    "lastName": "Profile",
+    "email": "candidate23@mail.com",
+    "phone": "+34 600 000 023",
+    "linkedin": "https://linkedin.com/in/candidate23",
+    "github": "https://github.com/candidate23",
+    "cvUrl": "https://cv.example.com/candidate23.pdf",
+    "location": "CDMX",
+    "status": "Screening",
+    "skills": [
+      "Docker",
+      "PostgreSQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-24",
+    "firstName": "Candidate24",
+    "lastName": "Profile",
+    "email": "candidate24@mail.com",
+    "phone": "+34 600 000 024",
+    "linkedin": "https://linkedin.com/in/candidate24",
+    "github": "https://github.com/candidate24",
+    "cvUrl": "https://cv.example.com/candidate24.pdf",
+    "location": "Bogota",
+    "status": "Interview",
+    "skills": [
+      "AWS",
+      "GraphQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-25",
+    "firstName": "Candidate25",
+    "lastName": "Profile",
+    "email": "candidate25@mail.com",
+    "phone": "+34 600 000 025",
+    "linkedin": "https://linkedin.com/in/candidate25",
+    "github": "https://github.com/candidate25",
+    "cvUrl": "https://cv.example.com/candidate25.pdf",
+    "location": "Buenos Aires",
+    "status": "Technical Interview",
+    "skills": [
+      "PostgreSQL",
+      "Figma"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-26",
+    "firstName": "Candidate26",
+    "lastName": "Profile",
+    "email": "candidate26@mail.com",
+    "phone": "+34 600 000 026",
+    "linkedin": "https://linkedin.com/in/candidate26",
+    "github": "https://github.com/candidate26",
+    "cvUrl": "https://cv.example.com/candidate26.pdf",
+    "location": "Madrid",
+    "status": "Offer",
+    "skills": [
+      "GraphQL",
+      "SQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-27",
+    "firstName": "Candidate27",
+    "lastName": "Profile",
+    "email": "candidate27@mail.com",
+    "phone": "+34 600 000 027",
+    "linkedin": "https://linkedin.com/in/candidate27",
+    "github": "https://github.com/candidate27",
+    "cvUrl": "https://cv.example.com/candidate27.pdf",
+    "location": "Barcelona",
+    "status": "Hired",
+    "skills": [
+      "Figma",
+      "Kubernetes"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-28",
+    "firstName": "Candidate28",
+    "lastName": "Profile",
+    "email": "candidate28@mail.com",
+    "phone": "+34 600 000 028",
+    "linkedin": "https://linkedin.com/in/candidate28",
+    "github": "https://github.com/candidate28",
+    "cvUrl": "https://cv.example.com/candidate28.pdf",
+    "location": "CDMX",
+    "status": "Rejected",
+    "skills": [
+      "SQL",
+      "CI/CD"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-29",
+    "firstName": "Candidate29",
+    "lastName": "Profile",
+    "email": "candidate29@mail.com",
+    "phone": "+34 600 000 029",
+    "linkedin": "https://linkedin.com/in/candidate29",
+    "github": "https://github.com/candidate29",
+    "cvUrl": "https://cv.example.com/candidate29.pdf",
+    "location": "Bogota",
+    "status": "Applied",
+    "skills": [
+      "Kubernetes",
+      "TypeScript"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-30",
+    "firstName": "Candidate30",
+    "lastName": "Profile",
+    "email": "candidate30@mail.com",
+    "phone": "+34 600 000 030",
+    "linkedin": "https://linkedin.com/in/candidate30",
+    "github": "https://github.com/candidate30",
+    "cvUrl": "https://cv.example.com/candidate30.pdf",
+    "location": "Buenos Aires",
+    "status": "Screening",
+    "skills": [
+      "CI/CD",
+      "React"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-31",
+    "firstName": "Candidate31",
+    "lastName": "Profile",
+    "email": "candidate31@mail.com",
+    "phone": "+34 600 000 031",
+    "linkedin": "https://linkedin.com/in/candidate31",
+    "github": "https://github.com/candidate31",
+    "cvUrl": "https://cv.example.com/candidate31.pdf",
+    "location": "Madrid",
+    "status": "Interview",
+    "skills": [
+      "TypeScript",
+      "Next.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-32",
+    "firstName": "Candidate32",
+    "lastName": "Profile",
+    "email": "candidate32@mail.com",
+    "phone": "+34 600 000 032",
+    "linkedin": "https://linkedin.com/in/candidate32",
+    "github": "https://github.com/candidate32",
+    "cvUrl": "https://cv.example.com/candidate32.pdf",
+    "location": "Barcelona",
+    "status": "Technical Interview",
+    "skills": [
+      "React",
+      "Node.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-33",
+    "firstName": "Candidate33",
+    "lastName": "Profile",
+    "email": "candidate33@mail.com",
+    "phone": "+34 600 000 033",
+    "linkedin": "https://linkedin.com/in/candidate33",
+    "github": "https://github.com/candidate33",
+    "cvUrl": "https://cv.example.com/candidate33.pdf",
+    "location": "CDMX",
+    "status": "Offer",
+    "skills": [
+      "Next.js",
+      "NestJS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-34",
+    "firstName": "Candidate34",
+    "lastName": "Profile",
+    "email": "candidate34@mail.com",
+    "phone": "+34 600 000 034",
+    "linkedin": "https://linkedin.com/in/candidate34",
+    "github": "https://github.com/candidate34",
+    "cvUrl": "https://cv.example.com/candidate34.pdf",
+    "location": "Bogota",
+    "status": "Hired",
+    "skills": [
+      "Node.js",
+      "Python"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-35",
+    "firstName": "Candidate35",
+    "lastName": "Profile",
+    "email": "candidate35@mail.com",
+    "phone": "+34 600 000 035",
+    "linkedin": "https://linkedin.com/in/candidate35",
+    "github": "https://github.com/candidate35",
+    "cvUrl": "https://cv.example.com/candidate35.pdf",
+    "location": "Buenos Aires",
+    "status": "Rejected",
+    "skills": [
+      "NestJS",
+      "FastAPI"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-36",
+    "firstName": "Candidate36",
+    "lastName": "Profile",
+    "email": "candidate36@mail.com",
+    "phone": "+34 600 000 036",
+    "linkedin": "https://linkedin.com/in/candidate36",
+    "github": "https://github.com/candidate36",
+    "cvUrl": "https://cv.example.com/candidate36.pdf",
+    "location": "Madrid",
+    "status": "Applied",
+    "skills": [
+      "Python",
+      "Docker"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-37",
+    "firstName": "Candidate37",
+    "lastName": "Profile",
+    "email": "candidate37@mail.com",
+    "phone": "+34 600 000 037",
+    "linkedin": "https://linkedin.com/in/candidate37",
+    "github": "https://github.com/candidate37",
+    "cvUrl": "https://cv.example.com/candidate37.pdf",
+    "location": "Barcelona",
+    "status": "Screening",
+    "skills": [
+      "FastAPI",
+      "AWS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-38",
+    "firstName": "Candidate38",
+    "lastName": "Profile",
+    "email": "candidate38@mail.com",
+    "phone": "+34 600 000 038",
+    "linkedin": "https://linkedin.com/in/candidate38",
+    "github": "https://github.com/candidate38",
+    "cvUrl": "https://cv.example.com/candidate38.pdf",
+    "location": "CDMX",
+    "status": "Interview",
+    "skills": [
+      "Docker",
+      "PostgreSQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-39",
+    "firstName": "Candidate39",
+    "lastName": "Profile",
+    "email": "candidate39@mail.com",
+    "phone": "+34 600 000 039",
+    "linkedin": "https://linkedin.com/in/candidate39",
+    "github": "https://github.com/candidate39",
+    "cvUrl": "https://cv.example.com/candidate39.pdf",
+    "location": "Bogota",
+    "status": "Technical Interview",
+    "skills": [
+      "AWS",
+      "GraphQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-40",
+    "firstName": "Candidate40",
+    "lastName": "Profile",
+    "email": "candidate40@mail.com",
+    "phone": "+34 600 000 040",
+    "linkedin": "https://linkedin.com/in/candidate40",
+    "github": "https://github.com/candidate40",
+    "cvUrl": "https://cv.example.com/candidate40.pdf",
+    "location": "Buenos Aires",
+    "status": "Offer",
+    "skills": [
+      "PostgreSQL",
+      "Figma"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-41",
+    "firstName": "Candidate41",
+    "lastName": "Profile",
+    "email": "candidate41@mail.com",
+    "phone": "+34 600 000 041",
+    "linkedin": "https://linkedin.com/in/candidate41",
+    "github": "https://github.com/candidate41",
+    "cvUrl": "https://cv.example.com/candidate41.pdf",
+    "location": "Madrid",
+    "status": "Hired",
+    "skills": [
+      "GraphQL",
+      "SQL"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-42",
+    "firstName": "Candidate42",
+    "lastName": "Profile",
+    "email": "candidate42@mail.com",
+    "phone": "+34 600 000 042",
+    "linkedin": "https://linkedin.com/in/candidate42",
+    "github": "https://github.com/candidate42",
+    "cvUrl": "https://cv.example.com/candidate42.pdf",
+    "location": "Barcelona",
+    "status": "Rejected",
+    "skills": [
+      "Figma",
+      "Kubernetes"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-43",
+    "firstName": "Candidate43",
+    "lastName": "Profile",
+    "email": "candidate43@mail.com",
+    "phone": "+34 600 000 043",
+    "linkedin": "https://linkedin.com/in/candidate43",
+    "github": "https://github.com/candidate43",
+    "cvUrl": "https://cv.example.com/candidate43.pdf",
+    "location": "CDMX",
+    "status": "Applied",
+    "skills": [
+      "SQL",
+      "CI/CD"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-44",
+    "firstName": "Candidate44",
+    "lastName": "Profile",
+    "email": "candidate44@mail.com",
+    "phone": "+34 600 000 044",
+    "linkedin": "https://linkedin.com/in/candidate44",
+    "github": "https://github.com/candidate44",
+    "cvUrl": "https://cv.example.com/candidate44.pdf",
+    "location": "Bogota",
+    "status": "Screening",
+    "skills": [
+      "Kubernetes",
+      "TypeScript"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-45",
+    "firstName": "Candidate45",
+    "lastName": "Profile",
+    "email": "candidate45@mail.com",
+    "phone": "+34 600 000 045",
+    "linkedin": "https://linkedin.com/in/candidate45",
+    "github": "https://github.com/candidate45",
+    "cvUrl": "https://cv.example.com/candidate45.pdf",
+    "location": "Buenos Aires",
+    "status": "Interview",
+    "skills": [
+      "CI/CD",
+      "React"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-46",
+    "firstName": "Candidate46",
+    "lastName": "Profile",
+    "email": "candidate46@mail.com",
+    "phone": "+34 600 000 046",
+    "linkedin": "https://linkedin.com/in/candidate46",
+    "github": "https://github.com/candidate46",
+    "cvUrl": "https://cv.example.com/candidate46.pdf",
+    "location": "Madrid",
+    "status": "Technical Interview",
+    "skills": [
+      "TypeScript",
+      "Next.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-47",
+    "firstName": "Candidate47",
+    "lastName": "Profile",
+    "email": "candidate47@mail.com",
+    "phone": "+34 600 000 047",
+    "linkedin": "https://linkedin.com/in/candidate47",
+    "github": "https://github.com/candidate47",
+    "cvUrl": "https://cv.example.com/candidate47.pdf",
+    "location": "Barcelona",
+    "status": "Offer",
+    "skills": [
+      "React",
+      "Node.js"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-48",
+    "firstName": "Candidate48",
+    "lastName": "Profile",
+    "email": "candidate48@mail.com",
+    "phone": "+34 600 000 048",
+    "linkedin": "https://linkedin.com/in/candidate48",
+    "github": "https://github.com/candidate48",
+    "cvUrl": "https://cv.example.com/candidate48.pdf",
+    "location": "CDMX",
+    "status": "Hired",
+    "skills": [
+      "Next.js",
+      "NestJS"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-49",
+    "firstName": "Candidate49",
+    "lastName": "Profile",
+    "email": "candidate49@mail.com",
+    "phone": "+34 600 000 049",
+    "linkedin": "https://linkedin.com/in/candidate49",
+    "github": "https://github.com/candidate49",
+    "cvUrl": "https://cv.example.com/candidate49.pdf",
+    "location": "Bogota",
+    "status": "Rejected",
+    "skills": [
+      "Node.js",
+      "Python"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "cand-50",
+    "firstName": "Candidate50",
+    "lastName": "Profile",
+    "email": "candidate50@mail.com",
+    "phone": "+34 600 000 050",
+    "linkedin": "https://linkedin.com/in/candidate50",
+    "github": "https://github.com/candidate50",
+    "cvUrl": "https://cv.example.com/candidate50.pdf",
+    "location": "Buenos Aires",
+    "status": "Applied",
+    "skills": [
+      "NestJS",
+      "FastAPI"
+    ],
+    "summary": "Experienced professional with strong technical background.",
+    "createdAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  }
+]

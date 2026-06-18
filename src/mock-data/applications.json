@@ -1,0 +1,902 @@
+[
+  {
+    "id": "app-1",
+    "candidateId": "cand-1",
+    "jobId": "job-1",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:47:18.955Z"
+  },
+  {
+    "id": "app-2",
+    "candidateId": "cand-2",
+    "jobId": "job-2",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:10.112Z"
+  },
+  {
+    "id": "app-3",
+    "candidateId": "cand-3",
+    "jobId": "job-3",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:45:46.899Z"
+  },
+  {
+    "id": "app-4",
+    "candidateId": "cand-4",
+    "jobId": "job-4",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:12.671Z"
+  },
+  {
+    "id": "app-5",
+    "candidateId": "cand-5",
+    "jobId": "job-5",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:17.835Z"
+  },
+  {
+    "id": "app-6",
+    "candidateId": "cand-6",
+    "jobId": "job-6",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:14.976Z"
+  },
+  {
+    "id": "app-7",
+    "candidateId": "cand-7",
+    "jobId": "job-7",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-8",
+    "candidateId": "cand-8",
+    "jobId": "job-8",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:20:31.576Z"
+  },
+  {
+    "id": "app-9",
+    "candidateId": "cand-9",
+    "jobId": "job-9",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:09.545Z"
+  },
+  {
+    "id": "app-10",
+    "candidateId": "cand-10",
+    "jobId": "job-10",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-11",
+    "candidateId": "cand-11",
+    "jobId": "job-11",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-12",
+    "candidateId": "cand-12",
+    "jobId": "job-12",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-13",
+    "candidateId": "cand-13",
+    "jobId": "job-13",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-14",
+    "candidateId": "cand-14",
+    "jobId": "job-14",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-15",
+    "candidateId": "cand-15",
+    "jobId": "job-15",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:47:42.698Z"
+  },
+  {
+    "id": "app-16",
+    "candidateId": "cand-16",
+    "jobId": "job-16",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:09.072Z"
+  },
+  {
+    "id": "app-17",
+    "candidateId": "cand-17",
+    "jobId": "job-17",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-18",
+    "candidateId": "cand-18",
+    "jobId": "job-18",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-19",
+    "candidateId": "cand-19",
+    "jobId": "job-19",
+    "stage": "Offer",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-20",
+    "candidateId": "cand-20",
+    "jobId": "job-20",
+    "stage": "Hired",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-21",
+    "candidateId": "cand-21",
+    "jobId": "job-1",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-22",
+    "candidateId": "cand-22",
+    "jobId": "job-2",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:54:12.878Z"
+  },
+  {
+    "id": "app-23",
+    "candidateId": "cand-23",
+    "jobId": "job-3",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:08.360Z"
+  },
+  {
+    "id": "app-24",
+    "candidateId": "cand-24",
+    "jobId": "job-4",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-25",
+    "candidateId": "cand-25",
+    "jobId": "job-5",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-26",
+    "candidateId": "cand-26",
+    "jobId": "job-6",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-27",
+    "candidateId": "cand-27",
+    "jobId": "job-7",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-28",
+    "candidateId": "cand-28",
+    "jobId": "job-8",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-29",
+    "candidateId": "cand-29",
+    "jobId": "job-9",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-18T23:30:57.170Z"
+  },
+  {
+    "id": "app-30",
+    "candidateId": "cand-30",
+    "jobId": "job-10",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:08.041Z"
+  },
+  {
+    "id": "app-31",
+    "candidateId": "cand-31",
+    "jobId": "job-11",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-32",
+    "candidateId": "cand-32",
+    "jobId": "job-12",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-33",
+    "candidateId": "cand-33",
+    "jobId": "job-13",
+    "stage": "Offer",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-34",
+    "candidateId": "cand-34",
+    "jobId": "job-14",
+    "stage": "Hired",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-35",
+    "candidateId": "cand-35",
+    "jobId": "job-15",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-36",
+    "candidateId": "cand-36",
+    "jobId": "job-16",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-18T23:32:13.778Z"
+  },
+  {
+    "id": "app-37",
+    "candidateId": "cand-37",
+    "jobId": "job-17",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:07.591Z"
+  },
+  {
+    "id": "app-38",
+    "candidateId": "cand-38",
+    "jobId": "job-18",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-39",
+    "candidateId": "cand-39",
+    "jobId": "job-19",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-40",
+    "candidateId": "cand-40",
+    "jobId": "job-20",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-41",
+    "candidateId": "cand-41",
+    "jobId": "job-1",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-42",
+    "candidateId": "cand-42",
+    "jobId": "job-2",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-43",
+    "candidateId": "cand-43",
+    "jobId": "job-3",
+    "stage": "Applied",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:04:59.697Z"
+  },
+  {
+    "id": "app-44",
+    "candidateId": "cand-44",
+    "jobId": "job-4",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:05:07.177Z"
+  },
+  {
+    "id": "app-45",
+    "candidateId": "cand-45",
+    "jobId": "job-5",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-46",
+    "candidateId": "cand-46",
+    "jobId": "job-6",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-47",
+    "candidateId": "cand-47",
+    "jobId": "job-7",
+    "stage": "Offer",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-48",
+    "candidateId": "cand-48",
+    "jobId": "job-8",
+    "stage": "Hired",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-49",
+    "candidateId": "cand-49",
+    "jobId": "job-9",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-50",
+    "candidateId": "cand-50",
+    "jobId": "job-10",
+    "stage": "Applied",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T19:04:59.339Z"
+  },
+  {
+    "id": "app-51",
+    "candidateId": "cand-1",
+    "jobId": "job-11",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-52",
+    "candidateId": "cand-2",
+    "jobId": "job-12",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-53",
+    "candidateId": "cand-3",
+    "jobId": "job-13",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-54",
+    "candidateId": "cand-4",
+    "jobId": "job-14",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-55",
+    "candidateId": "cand-5",
+    "jobId": "job-15",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-56",
+    "candidateId": "cand-6",
+    "jobId": "job-16",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-57",
+    "candidateId": "cand-7",
+    "jobId": "job-17",
+    "stage": "Applied",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-58",
+    "candidateId": "cand-8",
+    "jobId": "job-18",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-59",
+    "candidateId": "cand-9",
+    "jobId": "job-19",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-60",
+    "candidateId": "cand-10",
+    "jobId": "job-20",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-61",
+    "candidateId": "cand-11",
+    "jobId": "job-1",
+    "stage": "Offer",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-62",
+    "candidateId": "cand-12",
+    "jobId": "job-2",
+    "stage": "Hired",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-63",
+    "candidateId": "cand-13",
+    "jobId": "job-3",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-64",
+    "candidateId": "cand-14",
+    "jobId": "job-4",
+    "stage": "Applied",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-65",
+    "candidateId": "cand-15",
+    "jobId": "job-5",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-66",
+    "candidateId": "cand-16",
+    "jobId": "job-6",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-67",
+    "candidateId": "cand-17",
+    "jobId": "job-7",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-68",
+    "candidateId": "cand-18",
+    "jobId": "job-8",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-69",
+    "candidateId": "cand-19",
+    "jobId": "job-9",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-70",
+    "candidateId": "cand-20",
+    "jobId": "job-10",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-71",
+    "candidateId": "cand-21",
+    "jobId": "job-11",
+    "stage": "Applied",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-72",
+    "candidateId": "cand-22",
+    "jobId": "job-12",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-73",
+    "candidateId": "cand-23",
+    "jobId": "job-13",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-74",
+    "candidateId": "cand-24",
+    "jobId": "job-14",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-75",
+    "candidateId": "cand-25",
+    "jobId": "job-15",
+    "stage": "Offer",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-76",
+    "candidateId": "cand-26",
+    "jobId": "job-16",
+    "stage": "Hired",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-77",
+    "candidateId": "cand-27",
+    "jobId": "job-17",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-78",
+    "candidateId": "cand-28",
+    "jobId": "job-18",
+    "stage": "Applied",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-79",
+    "candidateId": "cand-29",
+    "jobId": "job-19",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-80",
+    "candidateId": "cand-30",
+    "jobId": "job-20",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-81",
+    "candidateId": "cand-31",
+    "jobId": "job-1",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-82",
+    "candidateId": "cand-32",
+    "jobId": "job-2",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-83",
+    "candidateId": "cand-33",
+    "jobId": "job-3",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-84",
+    "candidateId": "cand-34",
+    "jobId": "job-4",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-85",
+    "candidateId": "cand-35",
+    "jobId": "job-5",
+    "stage": "Applied",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-86",
+    "candidateId": "cand-36",
+    "jobId": "job-6",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-87",
+    "candidateId": "cand-37",
+    "jobId": "job-7",
+    "stage": "Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-88",
+    "candidateId": "cand-38",
+    "jobId": "job-8",
+    "stage": "Technical Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-89",
+    "candidateId": "cand-39",
+    "jobId": "job-9",
+    "stage": "Offer",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-90",
+    "candidateId": "cand-40",
+    "jobId": "job-10",
+    "stage": "Hired",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-91",
+    "candidateId": "cand-41",
+    "jobId": "job-11",
+    "stage": "Rejected",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-92",
+    "candidateId": "cand-42",
+    "jobId": "job-12",
+    "stage": "Applied",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-93",
+    "candidateId": "cand-43",
+    "jobId": "job-13",
+    "stage": "Screening",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-94",
+    "candidateId": "cand-44",
+    "jobId": "job-14",
+    "stage": "Interview",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-95",
+    "candidateId": "cand-45",
+    "jobId": "job-15",
+    "stage": "Technical Interview",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-96",
+    "candidateId": "cand-46",
+    "jobId": "job-16",
+    "stage": "Offer",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-97",
+    "candidateId": "cand-47",
+    "jobId": "job-17",
+    "stage": "Hired",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-98",
+    "candidateId": "cand-48",
+    "jobId": "job-18",
+    "stage": "Rejected",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-99",
+    "candidateId": "cand-49",
+    "jobId": "job-19",
+    "stage": "Applied",
+    "source": "careers",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  },
+  {
+    "id": "app-100",
+    "candidateId": "cand-50",
+    "jobId": "job-20",
+    "stage": "Screening",
+    "source": "referral",
+    "appliedAt": "2026-06-17T18:06:52.671Z",
+    "updatedAt": "2026-06-17T18:06:52.671Z"
+  }
+]
